@@ -1,5 +1,5 @@
 extension {
-    name = "extensions/twitter/furiganarenderinghelper.mpe"
+    name = "extensions/twitter/furiganahelper.mpe"
 }
 
 android {
